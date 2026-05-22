@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jony Motors | Taller Automotriz</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial;
+    background:#f4f4f4;
+}
+
+/* NAV */
+nav{
+    background:#111;
+    position: sticky;
+    top:0;
+    display:flex;
+    justify-content:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* HERO */
+.hero{
+    background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3');
+    background-size:cover;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.btn{
+    background:orange;
+    color:white;
+    padding:12px 18px;
+    border-radius:8px;
+    text-decoration:none;
+    display:inline-block;
+    margin-top:10px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* SECCIONES */
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+h2{
+    text-align:center;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* CARDS */
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* GALERIA */
+.gallery img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#autopartes">Autopartes</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#galeria">Trabajos</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="inicio">
+    <h1>Jony Motors</h1>
+    <p>Taller automotriz profesional - confianza y calidad</p>
+
+    <a class="btn" href="#contacto">Agendar cita</a>
+    <a class="btn" href="https://wa.me/51953029643?text=Hola%20quiero%20una%20cita">WhatsApp</a>
+</div>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+    <h2>Servicios</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Diagnóstico</h3>
+            <p>Escaneo completo del vehículo.</p>
+        </div>
+
+        <div class="card">
+            <h3>Motor</h3>
+            <p>Reparación y mantenimiento de motor.</p>
+        </div>
+
+        <div class="card">
+            <h3>Frenos</h3>
+            <p>Seguridad y revisión completa.</p>
+        </div>
+
+        <div class="card">
+            <h3>Suspensión</h3>
+            <p>Amortiguadores y dirección.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- AUTOPARTES -->
+<section id="autopartes">
+    <h2>Autopartes</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Filtros</h3>
+            <p>Aire, aceite y combustible.</p>
+        </div>
+
+        <div class="card">
+            <h3>Frenos</h3>
+            <p>Pastillas y discos.</p>
+        </div>
+
+        <div class="card">
+            <h3>Motor</h3>
+            <p>Pistones, válvulas y piezas.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+
+    <div class="card">
+        <p>
+            Jony Motors es un taller especializado con técnicos capacitados,
+            brindando servicio confiable, rápido y garantizado en mecánica automotriz.
+        </p>
+    </div>
+</section>
+
+<!-- GALERIA -->
+<section id="galeria">
+    <h2>Trabajos Realizados</h2>
+
+    <div class="grid gallery">
+
+        <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c">
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7">
+        <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc">
+
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+    <h2>Contacto</h2>
+
+    <div class="card">
+
+        <p>📞 953 029 643</p>
+        <p>📍 Taller Jony Motors</p>
+
+        <a class="btn"
+        href="https://wa.me/51953029643?text=Hola%20quiero%20informaci%C3%B3n%20de%20Jony%20Motors">
+        Escribir por WhatsApp
+        </a>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Jony Motors - Todos los derechos reservados</p>
+</footer>
+
+</body>
+
+</html>
